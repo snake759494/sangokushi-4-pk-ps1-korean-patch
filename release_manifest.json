@@ -1,0 +1,29 @@
+{
+  "version": "v1.0",
+  "game": "Sangokushi IV with Power-Up Kit (Japan) (Rev 1) SLPS-00979",
+  "patches": [
+    {
+      "source_name": "Sangokushi IV with Power-Up Kit (Japan) (Rev 1) (Track 01).bin",
+      "result_name": "Sangokushi IV with Power-Up Kit (Japan) (Rev 1) [KR] (Track 01).bin",
+      "xdelta": "Sangokushi_IV_PK_PS1_KO_v1.0.xdelta",
+      "xdelta_hash": {
+        "size": 36500250,
+        "md5": "b03413d78dfd6111094ae3c08f7d62f6",
+        "sha1": "bae906ff012279c705f3beaed35e97c177ffcd3a",
+        "sha256": "ef30cdf0616c62c802a09b1ed9213d5f64f95343af0e785c18244e519252385c"
+      },
+      "source": {
+        "size": 236627664,
+        "md5": "90fda3e492377067078c091b213c8ea1",
+        "sha1": "695c2804fb51b446d4e4c3b13af4e3f343d3f73a",
+        "sha256": "acce02e6a3ea96412cbfcc0a16adec6bbcdcf6954d143749a62caea8101d2204"
+      },
+      "result": {
+        "size": 236627664,
+        "md5": "924741319a4d1995431fb19148f23b9d",
+        "sha1": "d257e72ad6a6aae30d79d5fcab608d0e699ff199",
+        "sha256": "3d9509b7a9b20b9259217eac97bb1b76c7751f1236449553c5c6d2500f4d998b"
+      }
+    }
+  ]
+}
